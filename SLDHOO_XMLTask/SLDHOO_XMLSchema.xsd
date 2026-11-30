@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+    <!-- Egyszerű típusok - Felépítés -->
+    <xs:element name="taxitarsasag">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="utas" type="utasTipus" maxOccurs="unbounded"/>
+                <xs:element name="fuvar" type="fuvarTipus" maxOccurs="unbounded"/>
+                <xs:element name="sofor" type="soforTipus" maxOccurs="unbounded"/>
+                <xs:element name="auto" type="autoTipus" maxOccurs="unbounded"/>
+                <xs:element name="telephely" type="telephelyTipus" maxOccurs="unbounded"/>
+                <xs:element name="diszpecser" type="diszpecserTipus" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- PK Kulcsok -->
+        <xs:key name="utas_kulcs">
+            <xs:selector xpath="utas"/>
+            <xs:field xpath="@ukod"/>
+        </xs:key>
+
+        <xs:key name="sofor_kulcs">
+            <xs:selector xpath="sofor"/>
+            <xs:field xpath="@skod"/>
+        </xs:key>
+
+        <xs:key name="auto_kulcs">
+            <xs:selector xpath="auto"/>
+            <xs:field xpath="@akod"/>
+        </xs:key>
+
+        <xs:key name="telephely_kulcs">
+            <xs:selector xpath="telephely"/>
+            <xs:field xpath="@tkod"/>
+        </xs:key>
+
+        <xs:key name="diszpecser_kulcs">
+            <xs:selector xpath="diszpecser"/>
+            <xs:field xpath="@dkod"/>
+        </xs:key>
+
+        <!-- Idegen kulcsok -->
+        <xs:keyref refer="utas_kulcs" name="utas_idegen_kulcs">
+            <xs:selector xpath="fuvar"/>
+            <xs:field xpath="@u_s_u"/>
+        </xs:keyref>
+
+        <xs:keyref refer="sofor_kulcs" name="sofor_idegen_kulcs">
+            <xs:selector xpath="fuvar"/>
+            <xs:field xpath="@u_s_s"/>
+        </xs:keyref>
+
+        <xs:keyref refer="sofor_kulcs" name="sofor_auto_idegen_kulcs">
+            <xs:selector xpath="auto"/>
+            <xs:field xpath="@s_a"/>
+        </xs:keyref>
+
+        <xs:keyref refer="telephely_kulcs" name="telephely_auto_idegen_kulcs">
+            <xs:selector xpath="auto"/>
+            <xs:field xpath="@t_a"/>
+        </xs:keyref>
+
+        <xs:keyref refer="telephely_kulcs" name="telephely_diszpecser_idegen_kulcs">
+            <xs:selector xpath="diszpecser"/>
+            <xs:field xpath="@t_d"/>
+        </xs:keyref>
+
+        <!-- Az 1:1 kapcsolat megvalósításához -->
+        <xs:unique name="unique_auto">
+            <xs:selector xpath="auto"/>
+            <xs:field xpath="@s_a"/>
+        </xs:unique>
+
+    </xs:element>
+
+    <!-- Komplex típusok -->
+    <xs:complexType name="utasTipus">
+        <xs:sequence>
+            <xs:element name="nev" type="xs:string"/>
+            <xs:element name="telefonszam" type="xs:string"/>
+            <xs:element name="email" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="ukod" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="fuvarTipus">
+        <xs:sequence>
+            <xs:element name="honnan" type="xs:string"/>
+            <xs:element name="hova" type="xs:string"/>
+            <xs:element name="tavolsag" type="xs:integer"/>
+            <xs:element name="osszeg" type="xs:integer"/>
+        </xs:sequence>
+        <xs:attribute name="u_s_u" type="xs:string" use="required"/>
+        <xs:attribute name="u_s_s" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="soforTipus">
+        <xs:sequence>
+            <xs:element name="nev" type="xs:string"/>
+            <xs:element name="telefonszam" type="xs:string"/>
+            <xs:element name="kor" type="xs:integer"/>
+            <xs:element name="cim" type="cimTipus"/>
+        </xs:sequence>
+        <xs:attribute name="skod" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="cimTipus">
+        <xs:sequence>
+            <xs:element name="varos" type="xs:string"/>
+            <xs:element name="utca" type="xs:string"/>
+            <xs:element name="hazszam" type="xs:integer"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="autoTipus">
+        <xs:sequence>
+            <xs:element name="rendszam" type="xs:string"/>
+            <xs:element name="gyarto" type="xs:string"/>
+            <xs:element name="tipus" type="xs:string"/>
+            <xs:element name="szam" type="xs:integer"/>
+        </xs:sequence>
+        <xs:attribute name="akod" type="xs:string" use="required"/>
+        <xs:attribute name="s_a" type="xs:string" use="required"/>
+        <xs:attribute name="t_a" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="telephelyTipus">
+        <xs:sequence>
+            <xs:element name="nev" type="xs:string"/>
+            <xs:element name="parkolohely" type="xs:integer"/>
+            <xs:element name="cim" type="cimTipus"/>
+            <xs:element name="vezetoseg" type="vezetosegTipus" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="tkod" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="vezetosegTipus">
+        <xs:sequence>
+            <xs:element name="nev" type="xs:string"/>
+            <xs:element name="igazgatosag" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="diszpecserTipus">
+        <xs:sequence>
+            <xs:element name="nev" type="xs:string"/>
+            <xs:element name="fizetes" type="xs:integer"/>
+            <xs:element name="beosztas" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="dkod" type="xs:string" use="required"/>
+        <xs:attribute name="t_d" type="xs:string" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

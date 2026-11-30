@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<taxitarsasag xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
+              xs:noNamespaceSchemaLocation="SLDHOO_XMLSchema.xsd">
+
+    <!-- Utas -->
+    <utas ukod="u1">
+        <nev>Kovács Anna</nev>
+        <telefonszam>+36301234567</telefonszam>
+        <email>kovacs.anna@gmail.hu</email>
+    </utas>
+
+    <utas ukod="u2">
+        <nev>Kiss Péter</nev>
+        <telefonszam>+36207654321</telefonszam>
+        <email>kiss.peter@gmail.hu</email>
+    </utas>
+
+    <!-- Fuvar -->
+    <fuvar u_s_u="u1" u_s_s="s1">
+        <honnan>Búza tér</honnan>
+        <hova>Egyetemváros</hova>
+        <tavolsag>7</tavolsag>
+        <osszeg>3800</osszeg>
+    </fuvar>
+
+    <fuvar u_s_u="u2" u_s_s="s2">
+        <honnan>Tiszai pályaudvar</honnan>
+        <hova>Miskolctapolca</hova>
+        <tavolsag>9</tavolsag>
+        <osszeg>5200</osszeg>
+    </fuvar>
+
+    <!-- Sofőr -->
+    <sofor skod="s1">
+        <nev>Szabó Gábor</nev>
+        <telefonszam>+36701112233</telefonszam>
+        <kor>38</kor>
+        <cim>
+            <varos>Miskolc</varos>
+            <utca>Kossuth Lajos</utca>
+            <hazszam>2</hazszam>
+        </cim>
+    </sofor>
+
+    <sofor skod="s2">
+        <nev>Tóth László</nev>
+        <telefonszam>+36704445566</telefonszam>
+        <kor>45</kor>
+        <cim>
+            <varos>Miskolc</varos>
+            <utca>Arany János</utca>
+            <hazszam>3</hazszam>
+        </cim>
+    </sofor>
+
+    <!-- Autó -->
+    <auto akod="a1" s_a="s1" t_a="t1">
+        <rendszam>TXAB-123</rendszam>
+        <gyarto>Toyota</gyarto>
+        <tipus>Corolla</tipus>
+        <szam>55</szam>
+    </auto>
+
+    <auto akod="a2" s_a="s2" t_a="t2">
+        <rendszam>TXCD-456</rendszam>
+        <gyarto>Skoda</gyarto>
+        <tipus>Octavia</tipus>
+        <szam>16</szam>
+    </auto>
+
+    <!-- Telephely -->
+    <telephely tkod="t1">
+        <nev>Északi Telephely</nev>
+        <parkolohely>40</parkolohely>
+        <cim>
+            <varos>Miskolc</varos>
+            <utca>Szentpéteri kapu</utca>
+            <hazszam>103</hazszam>
+        </cim>
+        <vezetoseg>
+            <nev>Varga István</nev>
+            <igazgatosag>Ügyvezető</igazgatosag>
+        </vezetoseg>
+        <vezetoseg>
+            <nev>Szabó Jenő</nev>
+            <igazgatosag>HR igazgató</igazgatosag>
+        </vezetoseg>
+    </telephely>
+
+    <telephely tkod="t2">
+        <nev>Déli Telephely</nev>
+        <parkolohely>25</parkolohely>
+        <cim>
+            <varos>Miskolc</varos>
+            <utca>Pesti út</utca>
+            <hazszam>9</hazszam>
+        </cim>
+        <vezetoseg>
+            <nev>Kiss Árpád</nev>
+            <igazgatosag>Ügyvezető</igazgatosag>
+        </vezetoseg>
+        <vezetoseg>
+            <nev>Molnár Béla</nev>
+            <igazgatosag>PR igazgató</igazgatosag>
+        </vezetoseg>
+    </telephely>
+
+    <!-- Diszpécser -->
+    <diszpecser dkod="d1" t_d="t1">
+        <nev>Farkas Ferenc</nev>
+        <fizetes>450000</fizetes>
+        <beosztas>Nappali</beosztas>
+    </diszpecser>
+
+    <diszpecser dkod="d2" t_d="t2">
+        <nev>Balogh Balázs</nev>
+        <fizetes>430000</fizetes>
+        <beosztas>Éjszakai</beosztas>
+    </diszpecser>
+</taxitarsasag>
