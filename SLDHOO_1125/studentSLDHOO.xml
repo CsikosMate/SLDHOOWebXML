@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<?xml-stylesheet type = "text/xsl" href= "SLDHOO_hallgato.xsl"?>
+
+<class xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xs:noNamespaceSchemaLocation="studentSldhoo.xsd">
+    <student id="01">
+        <vezeteknev>Fekete</vezeteknev>
+        <keresztnev>Péter</keresztnev>
+        <becenev>Petya</becenev>
+        <kor>22</kor>
+    </student>
+    <student id="02">
+        <vezeteknev>Kék</vezeteknev>
+        <keresztnev>Dorka</keresztnev>
+        <becenev>Dorka</becenev>
+        <kor>20</kor>
+    </student>
+    <student id="03">
+        <vezeteknev>Zsoldos</vezeteknev>
+        <keresztnev>Andrea</keresztnev>
+        <becenev>Andi</becenev>
+        <kor>18</kor>
+    </student>
+</class>
