@@ -1,0 +1,177 @@
+{
+	"SLDHOO_orarend": {
+		"ora": [
+			{
+				"targy": "Elektrotechnika elektronika",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "8",
+					"ig": "10"
+				},
+				"helyszin": "III A4 fsz.",
+				"oktato": "Szabó Norbert",
+				"szak": "Mérnökinformatikus",
+				"_id": "01",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "WEB technológiák 1.",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "10",
+					"ig": "12"
+				},
+				"helyszin": "V A1 magasfsz3-4.",
+				"oktato": "Agárdi Anita",
+				"szak": "Mérnökinformatikus",
+				"_id": "02",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "Angol műszaki szaknyelv",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "12",
+					"ig": "14"
+				},
+				"helyszin": "C2 205",
+				"oktato": "Dorkó Dóra",
+				"szak": "Mérnökinformatikus",
+				"_id": "03",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "WEB technológiák 1.",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "14",
+					"ig": "16"
+				},
+				"helyszin": "In I. em. 101",
+				"oktato": "Agárdi Anita",
+				"szak": "Mérnökinformatikus",
+				"_id": "04",
+				"_tipus": "gyakorlat"
+			},
+			{
+				"targy": "Mobil programozási alapok",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "16",
+					"ig": "18"
+				},
+				"helyszin": "In I. em. 101",
+				"oktato": "Agárdi Anita",
+				"szak": "Mérnökinformatikus",
+				"_id": "05",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "Mobil programozási alapok",
+				"idopont": {
+					"nap": "hétfő",
+					"tol": "18",
+					"ig": "20"
+				},
+				"helyszin": "In I. em. 101",
+				"oktato": "Agárdi Anita",
+				"szak": "Mérnökinformatikus",
+				"_id": "06",
+				"_tipus": "gyakorlat"
+			},
+			{
+				"targy": "Mesterséges inteligencia alapjai",
+				"idopont": {
+					"nap": "kedd",
+					"tol": "8",
+					"ig": "10"
+				},
+				"helyszin": "XXXIII A1 magasfsz",
+				"oktato": "Fazekas Levente",
+				"szak": "Mérnökinformatikus",
+				"_id": "07",
+				"_tipus": "gyakorlat"
+			},
+			{
+				"targy": "Mesterséges inteligencia alapjai",
+				"idopont": {
+					"nap": "kedd",
+					"tol": "10",
+					"ig": "12"
+				},
+				"helyszin": "XXXII A1 magasfsz",
+				"oktato": "Kunné Dr. Tamás Judit",
+				"szak": "Mérnökinformatikus",
+				"_id": "08",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "Elektrotechnika elektronika",
+				"idopont": {
+					"nap": "kedd",
+					"tol": "14",
+					"ig": "16"
+				},
+				"helyszin": "A1 III. em. 308",
+				"oktato": "Szabó Norbert",
+				"szak": "Mérnökinformatikus",
+				"_id": "09",
+				"_tipus": "gyakorlat"
+			},
+			{
+				"targy": "Windows rendszergazda",
+				"idopont": {
+					"nap": "kedd",
+					"tol": "16",
+					"ig": "18"
+				},
+				"helyszin": "In I. em. 103",
+				"oktato": "Huszák Péter",
+				"szak": "Mérnökinformatikus",
+				"_id": "10",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "Windows rendszergazda",
+				"idopont": {
+					"nap": "kedd",
+					"tol": "18",
+					"ig": "20"
+				},
+				"helyszin": "In I. em. 103",
+				"oktato": "Huszák Péter",
+				"szak": "Mérnökinformatikus",
+				"_id": "11",
+				"_tipus": "gyakorlat"
+			},
+			{
+				"targy": "Webes adatkezelő környezetek",
+				"idopont": {
+					"nap": "szerda",
+					"tol": "8",
+					"ig": "10"
+				},
+				"helyszin": "In II. em. 202",
+				"oktato": "Kovács László",
+				"szak": "Mérnökinformatikus",
+				"_id": "12",
+				"_tipus": "előadás"
+			},
+			{
+				"targy": "Webes adatkezelő környezetek",
+				"idopont": {
+					"nap": "szerda",
+					"tol": "12",
+					"ig": "14"
+				},
+				"helyszin": "In I. em. 101",
+				"oktato": "Bednarik László",
+				"szak": "Mérnökinformatikus",
+				"_id": "13",
+				"_tipus": "gyakorlat"
+			}
+		],
+		"_xmlns:xs": "http://www.w3.org/2001/XMLSchema-instance",
+		"_xs:noNamespaceSchemaLocation": "SLDHOO_orarend.xsd"
+	}
+}
